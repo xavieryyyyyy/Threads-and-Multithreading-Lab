@@ -106,11 +106,11 @@ A race condition happens when the result depends on how operations from differen
 
 **What is the purpose of threading.Lock()?**
 
-threading.Lock() creates a lock that only one thread can acquire at a time. In Task 4, both workers use the same lock. Each worker acquires it on entering with lock:, updates the counter, and releases it when the block ends.
+threading.Lock() creates a lock that only one thread can acquire at a time. In Task 4, both workers use the same lock. The with block acquires the lock before the update and releases it when the worker leaves the block.
 
 **What is a critical section?**
 
-A critical section is the part of the code that reads or updates shared data and needs protection from conflicting access. Here it is counter += 1 inside with lock:. The protected operation includes reading the old value, adding one, and saving the new value.
+A critical section is the part of the code that reads or updates shared data and needs protection from conflicting access. Here the critical section is the counter += 1 statement inside the locked block. The protected operation includes reading the old value, adding one, and saving the new value.
 
 **Why is synchronization important when multiple threads access shared data?**
 
