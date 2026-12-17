@@ -3,7 +3,8 @@
 ## Student Information
 
 - Name: Yestin Paraguya
-- Section:
+- Section: B186.1
+- Instructor: Maria Fe P. Bahinting
 - Date: 17 December 2026
 
 ## Laboratory Description
