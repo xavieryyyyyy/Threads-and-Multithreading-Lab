@@ -3,6 +3,7 @@
 ## Student Information
 
 - Name: Yestin Paraguya
+- Course: BSCA
 - Section: B186.1
 - Instructor: Maria Fe P. Bahinting
 - Date: Nov 21
