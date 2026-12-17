@@ -156,7 +156,3 @@ The kernel keeps each native thread's ID, execution state, and scheduling detail
 - Recognize concurrent execution in terminal output.
 - Use join() to wait for a worker to finish.
 - Protect a shared update with a lock.
-
-## Conclusion
-
-Removing join() in Task 3 let the main thread continue while the worker was still busy. Task 4 used a lock for a different job. It protected each change to the counter, while join() decided when the main thread could read the finished count. The unlocked trials happened to reach the same total, so the reason to keep the lock is the guarantee it provides for the update itself.
